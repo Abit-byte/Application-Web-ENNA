@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Lexend+Deca:wght@100..900&display=swap');
+* {
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+body {
+    background-color: #fffaff;
+    font-family: "Lexend Deca", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+/************************************ coords */
+.coords {
+    width: 100%;
+    height: 40px;
+    background-color: #1e1b18;
+}
+.coords_span {
+    max-width: 1500px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    left: 50%;
+    translate: -50%;
+}
+.address {
+    color: white;
+    margin: 5px;
+    padding: 5px;
+    text-decoration: none;
+    font-style: normal;
+}
+.icon {
+    height: 30px;
+    width: auto;
+}
+/************************************ header */
+.header {
+    width: 100%;
+    height: 150px;
+    background-color: #ffffff;
+    box-shadow: 0 5px 30px #00000055;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.header_span {
+    max-width: 1500px;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    left: 50%;
+    translate: -50%;
+}
+.name {
+    color: #3A4852;
+    font-size: 40px;
+    font-weight: 500;
+}
+.subName {
+    color: #3A4852;
+    font-size: 20px;
+    font-weight: 300;
+}
+.vie_lu_lycee {
+    width: 95px;
+    height: 20px;
+    text-decoration: none;
+    font-style: normal;
+    text-align: center;
+    background-color: #63B1AF;
+    color: white;
+    padding: 10px;
+    border-radius: 0;
+    transition: .15s ease-in-out;
+    float: right;
+}
+.vie_lu_lycee:hover {
+    border-radius: 20px;
+    background-color: #63B1AF;
+}
+/************************************ body */
+.body {
+    max-width: 100%;
+    height: auto;
+    background-color: #fffaff;
+}
+.represent_image {
+    width: 100%;
+    height: 500px;
+    position: relative;
+    object-fit: cover;
+}
+.body_span {
+    max-width: 1500px;
+    height: 100%;
+    position: relative;
+    left: 50%;
+    translate: -50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.topic_panel {
+    width: 100%;
+    height: 300px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.news_panel {
+    width: 100%;
+    height: auto;
+    padding: 10px;
+    margin: 50px 0;
+    display: flex;
+    flex-direction: row;
+    justify-content:flex-start;
+    align-items: center;
+    overflow: auto;
+    gap: 10px;
+}
+/************************************ footer */
+.footer {
+    width: 100%;
+    height: 200px;
+    background-color: #d8315b;
+}
+.footer_span {
+    width: 1500px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+    left: 50%;
+    translate: -50%;
+}
+.coordonees {
+    color: white;
+}
+.coordonees::after {
+    content: ' ';
+    display: block;
+    height: 5px;
+    width: 50px;
+    background-color: #3e92cc;
+}
+.coordo {
+    color: white;
+    margin: 5px;
+    text-decoration: none;
+    font-style: normal;
+    transition: 0.1s;
+}

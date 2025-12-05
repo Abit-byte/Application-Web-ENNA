@@ -1,0 +1,42 @@
+.topic_card {
+    min-width: 250px;
+    height: 250px;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    box-shadow: 0 0 30px #00000055;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    overflow: hidden;
+}
+.topic_icon {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    top: 30px;
+    transition: .15s ease-out;
+}
+.topic_title {
+    color: #3A4852;
+    position: relative;
+    top: 30px;
+    transition: .15s ease-out;
+}
+.topic_card_button {
+    opacity: 0;
+    position: relative;
+    top: 30px;
+    transition: .1s ease-in-out;
+}
+.topic_card:hover .topic_icon {
+    top: 0;
+}
+.topic_card:hover .topic_title {
+    top: 0;
+}
+.topic_card:hover .topic_card_button {
+    opacity: 100%;
+    top: 0;
+}
